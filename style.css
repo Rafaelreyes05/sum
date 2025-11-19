@@ -1,0 +1,118 @@
+/* Fuente base y reset sencillo */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Fondo oscuro, contenido centrado */
+body {
+    min-height: 100vh;
+    background: #1042a5;
+    color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contenedor principal */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 1.5rem;
+}
+
+/* Tarjeta */
+.card {
+    background: #101218;
+    border-radius: 16px;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Título */
+.card h1 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    letter-spacing: 0.03em;
+}
+
+/* Inputs y labels */
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #c9ccd6;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 0.55rem 0.75rem;
+    border-radius: 10px;
+    border: 1px solid #262b3a;
+    background: #171b26;
+    color: #f5f5f5;
+    outline: none;
+    font-size: 0.95rem;
+    transition: border 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+input[type="number"]::placeholder {
+    color: #777c8c;
+}
+
+input[type="number"]:focus {
+    border-color: #4c8dff;
+    box-shadow: 0 0 0 1px rgba(76, 141, 255, 0.4);
+    background: #151925;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.7rem 1rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #4c8dff, #7f5dff);
+    color: #ffffff;
+    transition: transform 0.08s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+button:hover {
+    filter: brightness(1.07);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+    transform: translateY(1px) scale(0.99);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+/* Resultado */
+.result-label {
+    margin-top: 1.4rem;
+    font-size: 0.9rem;
+    color: #a3a7b5;
+}
+
+.result-value {
+    margin-top: 0.35rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+}
